@@ -14,7 +14,7 @@ public static class Statistics
         foreach (int n in numbers)
             sum += n;
 
-        return (double)sum / numbers.Length;
+        return sum / numbers.Length;
     }
 
     public static int Max(int[] numbers)
